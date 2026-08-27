@@ -2,7 +2,7 @@ package main.java;
 
 public class Calculator {
 	public int add(int a, int b) {
-        return a + b + 1;
+        return a + b;
     }
 	public int divide(int a, int b) {
 	    if (b == 0) {
